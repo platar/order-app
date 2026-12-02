@@ -1,0 +1,10 @@
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\config\SampleDataConfig.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\controller\OrderController.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\dto\OrderRequest.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\dto\OrderResponse.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\exception\GlobalExceptionHandler.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\exception\OrderNotFoundException.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\model\Order.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\OrderApplication.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\repository\OrderRepository.java
+C:\edu\copilot\order-app\src\main\java\com\example\orderapp\service\OrderService.java

@@ -49,6 +49,21 @@ class OrderControllerIntegrationTest {
     }
 
     @Test
+    void createOrderRejectsOrderNumberShorterThanSixCharacters() throws Exception {
+        OrderRequest request = new OrderRequest(
+                "12345",
+                "Test Customer",
+                new BigDecimal("125.50"),
+                "NEW"
+        );
+
+        mockMvc.perform(post("/api/orders")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(request)))
+                .andExpect(status().isBadRequest());
+    }
+
+    @Test
     void getMissingOrderReturnsNotFound() throws Exception {
         mockMvc.perform(get("/api/orders/999999"))
                 .andExpect(status().isNotFound());
